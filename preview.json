@@ -1,0 +1,9 @@
+{
+  "form_id": "pottery_signup",
+  "fields": [
+    {"id": "contact", "name": "email", "type": "text", "required": true},
+    {"id": "experience", "name": "experience", "type": "text", "required": false, "default": "beginner"},
+    {"id": "session", "name": "session", "type": "text", "required": true},
+    {"id": "wheel_count", "name": "wheel_count", "type": "integer", "required": false, "default": 1}
+  ]
+}
